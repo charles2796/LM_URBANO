@@ -1,0 +1,358 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Charles</title>
+    <link rel="icon" type="image/png" href="Asset 5icon.png" />
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="JavaScript.js" />
+    <script src="script.js"></script>
+  </head>
+
+  <body>
+    <!-- menú de pag -->
+    <header class="header">
+      <input type="checkbox" class="header__checkbox" id="open-menu" />
+      <label for="open-menu" class="header__open-nav-button" role="button"
+        >=
+      </label>
+      <div class="header__logo-container">
+        <img class="header__logo" src="Asset 5icon.png" />
+      </div>
+
+      <nav class="header__nav">
+        <ul class="header__nav-list">
+          <li class="header__nav-item"><a href="index.html">Inicio</a></li>
+          <li class="header__nav-item">
+            <a href="portafolio.html">Portafolio</a>
+          </li>
+          <li class="header__nav-item"><a href="contacto.html">Contacto</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <!-- Sección de Galería (Miniaturas) -->
+    <section class="gallery-section">
+      <h2
+        class="portfolio__title"
+        style="text-align: center; color: var(--naranja--color)"
+      >
+        Galería de Productos
+      </h2>
+      <div class="gallery-grid">
+        <!-- FOTOGRAFÍA -->
+        <div
+          class="gallery-thumb"
+          data-full="IMG/WhatsApp Image 2026-01-23 at 9.03.27 PM (10).png"
+          data-desc="Fotografía: Flor y abeja en Guasca"
+        >
+          <img
+            src="IMG/WhatsApp Image 2026-01-23 at 9.03.27 PM (10).png"
+            alt="Flor y abeja"
+          />
+        </div>
+        <div
+          class="gallery-thumb"
+          data-full="IMG/WhatsApp Image 2026-01-23 at 9.03.27 PM (11).png"
+          data-desc="Fotografía: UN cielo del Páramo de Sumapaz"
+        >
+          <img
+            src="IMG/WhatsApp Image 2026-01-23 at 9.03.27 PM (11).png"
+            alt="Cielo Páramo"
+          />
+        </div>
+        <div
+          class="gallery-thumb"
+          data-full="IMG/WhatsApp Image 2026-01-23 at 9.03.27 PM (12).png"
+          data-desc="Fotografía: El ojo de Purú"
+        >
+          <img
+            src="IMG/WhatsApp Image 2026-01-23 at 9.03.27 PM (12).png"
+            alt="El ojo de Purú"
+          />
+        </div>
+        <div
+          class="gallery-thumb"
+          data-full="IMG/WhatsApp Image 2026-01-23 at 9.03.27 PM (13).png"
+          data-desc="Fotografía: La creación de Idn Kamni"
+        >
+          <img
+            src="IMG/WhatsApp Image 2026-01-23 at 9.03.27 PM (13).png"
+            alt="Idn Kamni"
+          />
+        </div>
+        <div
+          class="gallery-thumb"
+          data-full="IMG/WhatsApp Image 2026-01-23 at 9.03.27 PM (14).png"
+          data-desc="Fotografía: Un gato pequeño"
+        >
+          <img
+            src="IMG/WhatsApp Image 2026-01-23 at 9.03.27 PM (14).png"
+            alt="Gato pequeño"
+          />
+        </div>
+        <div
+          class="gallery-thumb"
+          data-full="IMG/WhatsApp Image 2026-01-23 at 9.03.27 PM (15).png"
+          data-desc="Fotografía: Flor de la ciudad"
+        >
+          <img
+            src="IMG/WhatsApp Image 2026-01-23 at 9.03.27 PM (15).png"
+            alt="Flor ciudad"
+          />
+        </div>
+        <div
+          class="gallery-thumb"
+          data-full="IMG/WhatsApp Image 2026-01-23 at 9.03.27 PM (16).png"
+          data-desc="Fotografía: Un gato que posa"
+        >
+          <img
+            src="IMG/WhatsApp Image 2026-01-23 at 9.03.27 PM (16).png"
+            alt="Gato posando"
+          />
+        </div>
+        <div
+          class="gallery-thumb"
+          data-full="IMG/WhatsApp Image 2026-01-23 at 9.03.27 PM (2).png"
+          data-desc="Fotografía: En un cuarto"
+        >
+          <img
+            src="IMG/WhatsApp Image 2026-01-23 at 9.03.27 PM (2).png"
+            alt="En un cuarto"
+          />
+        </div>
+
+        <!-- ILUSTRACIÓN DIGITAL -->
+        <div
+          class="gallery-thumb"
+          data-full="IMG/WhatsApp Image 2026-01-23 at 9.03.27 PM (3).png"
+          data-desc="Ilustración Digital: Renacer"
+        >
+          <img
+            src="IMG/WhatsApp Image 2026-01-23 at 9.03.27 PM (3).png"
+            alt="Renacer"
+          />
+        </div>
+        <div
+          class="gallery-thumb"
+          data-full="IMG/WhatsApp Image 2026-01-23 at 9.03.27 PM (5) (1).png"
+          data-desc="Ilustración Digital: Verde"
+        >
+          <img
+            src="IMG/WhatsApp Image 2026-01-23 at 9.03.27 PM (5) (1).png"
+            alt="Verde"
+          />
+        </div>
+        <div
+          class="gallery-thumb"
+          data-full="IMG/WhatsApp Image 2026-01-23 at 9.03.27 PM (5).png"
+          data-desc="Ilustración Digital: Afro Salvaje"
+        >
+          <img
+            src="IMG/WhatsApp Image 2026-01-23 at 9.03.27 PM (5).png"
+            alt="Afro Salvaje"
+          />
+        </div>
+        <div
+          class="gallery-thumb"
+          data-full="IMG/WhatsApp Image 2026-01-23 at 9.03.27 PM (6).png"
+          data-desc="Ilustración Digital: Boceto Rápido"
+        >
+          <img
+            src="IMG/WhatsApp Image 2026-01-23 at 9.03.27 PM (6).png"
+            alt="Boceto Rápido"
+          />
+        </div>
+        <div
+          class="gallery-thumb"
+          data-full="IMG/WhatsApp Image 2026-01-23 at 9.03.27 PM (7) (1).png"
+          data-desc="Ilustración Digital: Prueba Rasgos"
+        >
+          <img
+            src="IMG/WhatsApp Image 2026-01-23 at 9.03.27 PM (7) (1).png"
+            alt="Prueba Rasgos"
+          />
+        </div>
+        <div
+          class="gallery-thumb"
+          data-full="IMG/WhatsApp Image 2026-01-23 at 9.03.27 PM (7).png"
+          data-desc="Ilustración Digital: Prueba Rasgos Tablet"
+        >
+          <img
+            src="IMG/WhatsApp Image 2026-01-23 at 9.03.27 PM (7).png"
+            alt="Prueba Rasgos Tablet"
+          />
+        </div>
+
+        <!-- PUBLICIDAD -->
+        <div
+          class="gallery-thumb"
+          data-full="IMG/WhatsApp Image 2026-01-23 at 9.03.27 PM (8).png"
+          data-desc="Publicidad: Rios Bar"
+        >
+          <img
+            src="IMG/WhatsApp Image 2026-01-23 at 9.03.27 PM (8).png"
+            alt="Rios Bar"
+          />
+        </div>
+        <div
+          class="gallery-thumb"
+          data-full="IMG/WhatsApp Image 2026-01-23 at 9.03.27 PM (9).png"
+          data-desc="Publicidad: El Chato - Cerveza"
+        >
+          <img
+            src="IMG/WhatsApp Image 2026-01-23 at 9.03.27 PM (9).png"
+            alt="El Chato"
+          />
+        </div>
+        <div
+          class="gallery-thumb"
+          data-full="IMG/WhatsApp Image 2026-01-23 at 9.03.27 PM (9).png"
+          data-desc="Publicidad: Punto Feliz"
+        >
+          <img
+            src="IMG/WhatsApp Image 2026-01-23 at 9.03.27 PM (9).png"
+            alt="Punto Feliz"
+          />
+        </div>
+        <div
+          class="gallery-thumb"
+          data-full="IMG/WhatsApp Image 2026-01-23 at 9.03.27 PM.png"
+          data-desc="Publicidad: SUMAPAZ"
+        >
+          <img
+            src="IMG/WhatsApp Image 2026-01-23 at 9.03.27 PM.png"
+            alt="SUMAPAZ"
+          />
+        </div>
+        <div
+          class="gallery-thumb"
+          data-full="IMG/WhatsApp Image 2026-01-23 at 9.04.36 PM.png"
+          data-desc="Publicidad: Punto Feliz Guarapillo"
+        >
+          <img
+            src="IMG/WhatsApp Image 2026-01-23 at 9.04.36 PM.png"
+            alt="Punto Feliz Guarapillo"
+          />
+        </div>
+        <div
+          class="gallery-thumb"
+          data-full="IMG/WhatsApp Image 2026-01-23 at 9.06.50 PM (1).png"
+          data-desc="Publicidad: La edición importa"
+        >
+          <img
+            src="IMG/WhatsApp Image 2026-01-23 at 9.06.50 PM (1).png"
+            alt="La edición importa"
+          />
+        </div>
+        <div
+          class="gallery-thumb"
+          data-full="IMG/WhatsApp Image 2026-01-23 at 9.06.50 PM (2).png"
+          data-desc="Publicidad: La edición importa (Gato)"
+        >
+          <img
+            src="IMG/WhatsApp Image 2026-01-23 at 9.06.50 PM (2).png"
+            alt="La edición importa Gato"
+          />
+        </div>
+
+        <!-- ILUSTRACIÓN ANÁLOGA -->
+        <div
+          class="gallery-thumb"
+          data-full="IMG/WhatsApp Image 2026-01-23 at 9.06.50 PM (3).png"
+          data-desc="Ilustración Análoga: Retrato de Morbo"
+        >
+          <img
+            src="IMG/WhatsApp Image 2026-01-23 at 9.06.50 PM (3).png"
+            alt="Retrato de Morbo"
+          />
+        </div>
+        <div
+          class="gallery-thumb"
+          data-full="IMG/WhatsApp Image 2026-01-23 at 9.06.50 PM (4).png"
+          data-desc="Ilustración Análoga: Senos de Alcance"
+        >
+          <img
+            src="IMG/WhatsApp Image 2026-01-23 at 9.06.50 PM (4).png"
+            alt="Senos de Alcance"
+          />
+        </div>
+        <div
+          class="gallery-thumb"
+          data-full="IMG/WhatsApp Image 2026-01-23 at 9.06.50 PM.png"
+          data-desc="Ilustración Análoga: Una Selfie"
+        >
+          <img
+            src="IMG/WhatsApp Image 2026-01-23 at 9.06.50 PM.png"
+            alt="Una Selfie"
+          />
+        </div>
+        <div
+          class="gallery-thumb"
+          data-full="IMG/WhatsApp Image 2026-01-24 at 9.07.08 AM.png"
+          data-desc="Ilustración Análoga: Deadpool"
+        >
+          <img
+            src="IMG/WhatsApp Image 2026-01-24 at 9.07.08 AM.png"
+            alt="Deadpool"
+          />
+        </div>
+        <div
+          class="gallery-thumb"
+          data-full="IMG/WhatsApp Image 2026-01-24 at 9.07.09 AM (1).png"
+          data-desc="Ilustración Análoga: La Pose Rosada"
+        >
+          <img
+            src="IMG/WhatsApp Image 2026-01-24 at 9.07.09 AM (1).png"
+            alt="La Pose Rosada"
+          />
+        </div>
+      </div>
+    </section>
+
+    <!-- Modal Lightbox (Slider Grande) -->
+    <div id="gallery-modal" class="modal">
+      <span class="modal-close">&times;</span>
+      <button class="modal-nav prev">&#10094;</button>
+      <div class="modal-content">
+        <img id="modal-img" src="" class="modal-img" />
+        <p id="modal-desc" class="modal-desc"></p>
+      </div>
+      <button class="modal-nav next">&#10095;</button>
+    </div>
+
+    <footer>
+      <div class="footer-container">
+        <div class="footer-section">
+          <h3>Navegación</h3>
+          <ul class="footer-nav-list">
+            <li class="footer-nav-item"><a href="index.html">Inicio</a></li>
+            <li class="footer-nav-item">
+              <a href="portafolio.html">Portafolio</a>
+            </li>
+            <li class="footer-nav-item">
+              <a href="contacto.html">Contacto</a>
+            </li>
+          </ul>
+        </div>
+        <div class="footer-section">
+          <h3>Sígueme en redes sociales</h3>
+          <a href="https://www.instagram.com/charlescreativo/" target="_blank"
+            >Instagram</a
+          >
+          <a href="https://www.linkedin.com/in/charles-co27/" target="_blank"
+            >LinkedIn</a
+          >
+          <a href="https://wa.me/qr/DD64USS7RJG4G1" target="_blank">WhatsApp</a>
+        </div>
+        <div class="footer-section">
+          <h3>Contacto</h3>
+          <p>Correo: charles@ejemplo.com</p>
+          <p>Teléfono: +57 300 000 0000</p>
+        </div>
+      </div>
+      <div class="footer-copyright">Charles creativo - Copyright</div>
+    </footer>
+  </body>
+</html>
